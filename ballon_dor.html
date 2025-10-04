@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Prehľad Finalistov Zlatej Lopty 2024</title>
+    <style>
+        /* --- VŠEOBECNÝ DIZAJN A POZADIE --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            /* NOVÉ POZADIE: Gay Pride Flag */
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Gay_Pride_Flag.svg/1200px-Gay_Pride_Flag.svg.png') repeat fixed;
+            background-size: cover;
+            min-height: 100vh;
+            scroll-behavior: smooth; /* Hladký prechod pri kliknutí na meno */
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        h1 {
+            color: #ffcc00; /* Zlatá farba */
+            text-align: center;
+            padding: 20px 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        /* --- SEKCIA MENU/ZOZNAM HRÁČOV --- */
+        #menu {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        #menu h2 {
+            color: #2a5298;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        .player-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .player-list a {
+            text-decoration: none;
+            color: #2a5298;
+            background-color: #f0f0f0;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .player-list a:hover {
+            background-color: #ffcc00; /* Zlatá pri prechode myšou */
+            color: #1e3c72;
+        }
+
+        /* --- SEKCIA DETAILOV HRÁČA --- */
+        .player-section {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            color: #333;
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+        }
+        .player-section h2 {
+            color: #2a5298;
+            border-bottom: 3px solid #ffcc00;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .player-info {
+            flex-grow: 1;
+        }
+        .player-image {
+            width: 250px;
+            height: 250px;
+            overflow: hidden;
+            border-radius: 50%; /* Kruhový obrázok */
+            border: 5px solid #ffcc00;
+            flex-shrink: 0; /* Zabráni zmenšovaniu pri malých obrazovkách */
+        }
+        .player-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .stats p {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+        .stats strong {
+            color: #1e3c72;
+        }
+        
+        /* Tlačidlo späť na menu */
+        .back-to-top {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+            color: #2a5298;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .back-to-top:hover {
+             text-decoration: underline;
+        }
+
+        /* Nový štýl pre Infantina */
+        .infantino-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            text-align: center;
+        }
+        .infantino-section img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 15px;
+            border: 3px solid #1e3c72;
+        }
+        .infantino-section h3 {
+            color: #1e3c72;
+            margin-bottom: 5px;
+        }
+
+        /* Skrytie obrázkov, ak sú URL prázdne (aby sa nezobrazovala chyba) */
+        img[src=""] { display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🏆 Ako Pessi okradol Dariusa | by Michal Bazala</h1>
+
+    <section id="menu">
+        <h2>Vyberte Hráča:</h2>
+        <ul class="player-list">
+            <li><a href="#messi">Lionel Messi</a></li>
+            <li><a href="#haaland">Erling Haaland</a></li>
+            <li><a href="#mbappe">Kylian Mbappé</a></li>
+            <li><a href="#vinicius">Vinícius Júnior</a></li>
+            <li><a href="#rusinak">Dárius Rusiňák</a></li> 
+        </ul>
+    </section>
+
+    <section id="messi" class="player-section">
+        <div class="player-image">
+            <img src="https://i.pinimg.com/474x/dc/7d/c2/dc7dc235d46ae1c89161e680f8d4d0ed.jpg" alt="Lionel Messi">
+        </div>
+        <div class="player-info">
+            <h2>Lionel Messi</h2>
+            <p><strong>Klub:</strong> Inter Miami CF / Reprezentácia: Argentína</p>
+            <p><strong>Pozícia:</strong> Útočník / Záložník</p>
+            <hr>
+            <h3>Prehľad Sezóny:</h3>
+            <p>
+                Okradol veľa ľudí a napomáhal mu k tomu jeho **papi Infantino** a skupinka rozhodcov. Ak si myslíte, že to tak nebolo, tak si kuknite **meet the grahams edity na tiktoku**.
+            </p>
+            
+            <div class="infantino-section">
+                <h3>Infantino (prezident FIFA):</h3>
+                <img src="https://media.gettyimages.com/id/1245715197/photo/final-fifa-world-cup-qatar-2022.jpg?s=1024x1024&w=gi&k=20&c=vQsZhns1bYioVrJL-BztSfO_C20Z17NGG2F_u7nlJCI=" alt="Gianni Infantino">
+            </div>
+            
+            <a href="#menu" class="back-to-top">↑ Späť na zoznam hráčov</a>
+        </div>
+    </section>
+
+    <section id="haaland" class="player-section">
+        <div class="player-image">
+            <img src="https://img.allfootballapp.com/www/M00/30/9B/CgAGVWLEPN6ARVVsAAx6zPaLGzw275.jpg" alt="Erling Haaland">
+        </div>
+        <div class="player-info">
+            <h2>Erling Haaland</h2>
+            <p><strong>Klub:</strong> Manchester City / Reprezentácia: Nórsko</p>
+            <p><strong>Pozícia:</strong> Útočník</p>
+            <hr>
+            <h3>Prehľad Sezóny:</h3>
+            <p>Fenomenálny strelecký výkon a dominancia v Premier League a Lige Majstrov. Je synonymom pre góly a fyzickú silu v šestnástke.</p>
+            <div class="stats">
+                <p><strong>Góly v sezóne:</strong> 51</p>
+                <p><strong>Asistencie:</strong> 9</p>
+                <p><strong>Trofeje (Top 3):</strong> Premier League, FA Cup</p>
+            </div>
+            <a href="#menu" class="back-to-top">↑ Späť na zoznam hráčov</a>
+        </div>
+    </section>
+    
+    <section id="mbappe" class="player-section">
+        <div class="player-image">
+            <img src="https://sfo3.digitaloceanspaces.com/images.koolteee/wp-content/uploads/2024/05/10170452/MMbappe-Mbappe-Funny-Meme-T-Shirt-1.jpg" alt="Kylian Mbappé">
+        </div>
+        <div class="player-info">
+            <h2>Kylian Mbappé</h2>
+            <p><strong>Klub:</strong> Real Madrid / Reprezentácia: Francúzsko</p>
+            <p><strong>Pozícia:</strong> Útočník</p>
+            <hr>
+            <h3>Prehľad Sezóny:</h3>
+            <p>Jeho kontroverzný prestup a nesmierna rýchlosť robia z neho mediálnu hviezdu. Udržal si vysoké strelecké tempo v náročnej konkurencii.</p>
+            <div class="stats">
+                <p><strong>Góly v sezóne:</strong> 44</p>
+                <p><strong>Asistencie:</strong> 15</p>
+                <p><strong>Trofeje (Top 3):</strong> Ligue 1, Francúzsky pohár</p>
+            </div>
+            <a href="#menu" class="back-to-top">↑ Späť na zoznam hráčov</a>
+        </div>
+    </section>
+
+    <section id="vinicius" class="player-section">
+        <div class="player-image">
+            <img src="https://img.theweek.in/content/dam/week/week/news/sports/images/2024/11/25/vinicius-junior-cry-ap.jpg" alt="Vinícius Júnior">
+        </div>
+        <div class="player-info">
+            <h2>Vinícius Júnior</h2>
+            <p><strong>Klub:</strong> Real Madrid / Reprezentácia: Brazília</p>
+            <p><strong>Pozícia:</strong> Krídelník</p>
+            <hr>
+            <h3>Prehľad Sezóny:</h3>
+            <p>Kľúčová postava pri úspechu Realu Madrid, prináša rýchlosť, kľučky a dôležité góly v rozhodujúcich zápasoch Ligy Majstrov.</p>
+            <div class="stats">
+                <p><strong>Góly v sezóne:</strong> 25</p>
+                <p><strong>Asistencie:</strong> 18</p>
+                <p><strong>Trofeje (Top 3):</strong> La Liga, Liga Majstrov UEFA</p>
+            </div>
+            <a href="#menu" class="back-to-top">↑ Späť na zoznam hráčov</a>
+        </div>
+    </section>
+
+    <section id="rusinak" class="player-section">
+        <div class="player-image">
+            <img src="https://api.sportnet.online/v1/ppo/futbalsfz.sk/users/64f1afb8f17aea9db522376d/formal-photo/af97ad33-1f95-4e38-9eb8-2b1c7774ee98" alt="Dárius Rusiňák">
+        </div>
+        <div class="player-info">
+            <h2>Dárius Rusiňák</h2>
+            <p><strong>Klub:</strong> TJ Start Veľké Rovné / Reprezentácia: Slovensko</p>
+            <p><strong>Pozícia:</strong> Stredopoliar / Útočník</p>
+            <hr>
+            <h3>Prehľad Sezóny:</h3>
+            <p>
+                Dárius Rusiňák je prototypom moderného futbalistu, ktorého talent presahuje hranice Slovenska. Vďaka jeho neúnavnej pracovitosti na ihrisku, precíznej prihrávke a výnimočnej vízií hry dominuje v každom zápase. Jeho schopnosť kontrolovať tempo hry, zrýchliť útok v kľúčových momentoch a zároveň sa vrátiť brániť z neho robia najkomplexnejšieho hráča Európy. Mimo ihriska je známy svojou silnou mentálnou odolnosťou a lídrovskými schopnosťami, ktoré dokážu pozdvihnúť výkon celého tímu. Jeho technická zručnosť s loptou, vrátane neuveriteľných driblingov a presných striel z diaľky, je trieda sama o sebe. Je skutočným klenotom. Všetci analytici sa zhodujú, že jeho futbalová inteligencia je na úrovni Xaviho či Iniestu.
+            </p>
+            <p style="color: red; font-weight: bold; margin-top: 20px;">
+                Bol okradnutý Lionelom Messim, aj napriek tomu, že dal v sezóne neuveriteľných **67 gólov**. Okrem futbalu je Dárius Rusiňák aj talentovaný hudobník, ktorý zložil hit **emo freestyle by darkuj**.
+            </p>
+            <div class="stats">
+                <p><strong>Góly v sezóne:</strong> 67</p>
+                <p><strong>Asistencie:</strong> 31</p>
+                <p><strong>Trofeje (Top 3):</strong> Slovenský Pohár</p>
+            </div>
+            <a href="#menu" class="back-to-top">↑ Späť na zoznam hráčov</a>
+        </div>
+    </section>
+    
+    <p style="text-align: center; color: rgba(255, 255, 255, 0.7); padding: 20px;">© <a href="http://gejmenrobbery.bazala.com" style="color: #ffcc00; text-decoration: none;">gejmenrobbery.bazala.com</a></p>
+
+</div>
+</body>
+</html>
